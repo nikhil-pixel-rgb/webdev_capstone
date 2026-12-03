@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SkillForge — Practical online learning platform for coding, design, data, cloud, and product skills." />
+  <title>SkillForge | Practical Online Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="2nd.css" />
+  <script src="3rd.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SkillForge Home">
+        <span class="brand-icon" aria-hidden="true">⚡</span>
+        <span class="brand-name">SkillForge</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle-btn"
+        id="nav-toggle-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Tracks</a></li>
+          <li><a href="#courses">Catalog</a></li>
+          <li><a href="#testimonials">Stories</a></li>
+          <li><a href="#pricing">Plans</a></li>
+          <li><a href="#contact">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#pricing" class="btn btn-outline">Sign In</a>
+          <a href="#contact" class="btn btn-primary">Join Free</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge-pill">2026 Cohort &amp; Self-Paced Labs Open</span>
+          <h1 id="hero-heading">Build Real Tech &amp; Product Skills Through Hands-On Labs</h1>
+          <p class="hero-tagline">
+            Learn software engineering, data workflows, interface design, and cloud deployment with structured projects instead of passive lectures.
+          </p>
+
+          <form class="hero-search" id="hero-search-form" role="search" aria-label="Search courses">
+            <label for="hero-search-input" class="sr-only">Search by skill or course title</label>
+            <input
+              type="search"
+              id="hero-search-input"
+              name="q"
+              placeholder="Search skills: JavaScript, Figma, SQL, Python, Docker..."
+            />
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+
+          <ul class="hero-stats" aria-label="Key metrics">
+            <li><strong>180+</strong> Guided Labs</li>
+            <li><strong>4.9/5</strong> Learner Score</li>
+            <li><strong>Lifetime</strong> Material Access</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420' width='600' height='420'%3E%3Cdefs%3E%3ClinearGradient id='tealGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230F766E'/%3E%3Cstop offset='100%25' stop-color='%23111827'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='420' rx='20' fill='url(%23tealGrad)'/%3E%3Crect x='54' y='48' width='492' height='324' rx='14' fill='%23FFFFFF'/%3E%3Crect x='54' y='48' width='492' height='38' rx='14' fill='%23F3F4F6'/%3E%3Ccircle cx='80' cy='67' r='6' fill='%23E11D48'/%3E%3Ccircle cx='100' cy='67' r='6' fill='%23D97706'/%3E%3Ccircle cx='120' cy='67' r='6' fill='%230F766E'/%3E%3Crect x='82' y='110' width='210' height='110' rx='10' fill='%23F0FDFA' stroke='%2399F6E4'/%3E%3Crect x='100' y='130' width='110' height='12' rx='6' fill='%230F766E'/%3E%3Crect x='100' y='152' width='160' height='9' rx='4' fill='%236B7280'/%3E%3Crect x='100' y='170' width='130' height='9' rx='4' fill='%239CA3AF'/%3E%3Crect x='100' y='190' width='82' height='18' rx='9' fill='%230F766E'/%3E%3Crect x='310' y='110' width='208' height='110' rx='10' fill='%23FFF1F2' stroke='%23FECDD3'/%3E%3Crect x='328' y='130' width='120' height='12' rx='6' fill='%23BE123C'/%3E%3Crect x='328' y='154' width='165' height='9' rx='4' fill='%236B7280'/%3E%3Crect x='328' y='174' width='140' height='9' rx='4' fill='%239CA3AF'/%3E%3Crect x='82' y='240' width='436' height='106' rx='10' fill='%23F9FAFB' stroke='%23E5E7EB'/%3E%3Crect x='102' y='262' width='190' height='13' rx='6' fill='%23111827'/%3E%3Crect x='102' y='286' width='270' height='9' rx='4' fill='%236B7280'/%3E%3Crect x='102' y='306' width='210' height='9' rx='4' fill='%239CA3AF'/%3E%3Crect x='404' y='266' width='94' height='36' rx='8' fill='%23E11D48'/%3E%3Ctext x='451' y='289' font-family='sans-serif' font-size='12' font-weight='bold' fill='%23FFFFFF' text-anchor='middle'%3ELab Ready%3C/text%3E%3C/svg%3E"
+            alt="SkillForge interactive workspace showing course modules and lab status"
+            width="600"
+            height="420"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="categories-heading">Learning Tracks</h2>
+          <p>Click any track to filter the course catalog below</p>
+        </div>
+
+        <ul class="category-grid">
+          <li>
+            <a href="#courses" class="category-card" data-category="Development">
+              <span class="cat-icon" aria-hidden="true">💻</span>
+              <div>
+                <h3>Web &amp; App Dev</h3>
+                <p>48 Courses</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="category-card" data-category="UI/UX Design">
+              <span class="cat-icon" aria-hidden="true">🎨</span>
+              <div>
+                <h3>Product &amp; UI Design</h3>
+                <p>32 Courses</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="category-card" data-category="Data Science">
+              <span class="cat-icon" aria-hidden="true">📊</span>
+              <div>
+                <h3>Data &amp; Analytics</h3>
+                <p>41 Courses</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="category-card" data-category="AI & ML">
+              <span class="cat-icon" aria-hidden="true">🤖</span>
+              <div>
+                <h3>Applied AI &amp; ML</h3>
+                <p>29 Courses</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="category-card" data-category="Business">
+              <span class="cat-icon" aria-hidden="true">📈</span>
+              <div>
+                <h3>Product &amp; Growth</h3>
+                <p>36 Courses</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="category-card" data-category="Cloud DevOps">
+              <span class="cat-icon" aria-hidden="true">☁️</span>
+              <div>
+                <h3>Cloud &amp; DevOps</h3>
+                <p>24 Courses</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section courses-section" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 id="courses-heading">Course Catalog</h2>
+            <p>Project-based courses with graded assignments and certificates</p>
+          </div>
+          <span class="results-badge" id="results-badge">Showing 6 Courses</span>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="filter-sidebar" aria-label="Filter courses">
+            <h3>Refine Results</h3>
+
+            <fieldset class="filter-group">
+              <legend>Difficulty</legend>
+              <label class="check-item"><input type="checkbox" class="level-filter" value="Beginner" checked /> Beginner</label>
+              <label class="check-item"><input type="checkbox" class="level-filter" value="Intermediate" checked /> Intermediate</label>
+              <label class="check-item"><input type="checkbox" class="level-filter" value="Advanced" checked /> Advanced</label>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Time Commitment</legend>
+              <label class="check-item"><input type="radio" name="duration" value="all" checked /> Any Length</label>
+              <label class="check-item"><input type="radio" name="duration" value="short" /> Under 10 Hours</label>
+              <label class="check-item"><input type="radio" name="duration" value="medium" /> 10 – 30 Hours</label>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Included Perks</legend>
+              <label class="check-item"><input type="checkbox" class="feature-filter" value="certificate" checked /> Certificate</label>
+              <label class="check-item"><input type="checkbox" class="feature-filter" value="capstone" checked /> Capstone Lab</label>
+              <label class="check-item"><input type="checkbox" class="feature-filter" value="mentor" /> Mentor Review</label>
+            </fieldset>
+
+            <button type="button" class="btn btn-outline btn-block" id="reset-filters-btn">Clear Filters</button>
+          </aside>
+
+          <div class="course-grid" id="course-grid">
+            <article class="course-card" data-category="Development" data-level="Beginner" data-duration="medium" data-features="certificate,capstone">
+              <img src="images/course-webdev.svg" alt="Frontend code editor preview" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-teal">Development</span>
+                  <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9 (1,420)</span>
+                </div>
+                <h3>Frontend Foundations: HTML, CSS &amp; JS</h3>
+                <p>Build responsive interfaces, layout grids, and interactive DOM components from scratch.</p>
+                <div class="course-footer">
+                  <span class="price">$49 <del>$99</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card" data-category="UI/UX Design" data-level="Beginner" data-duration="short" data-features="certificate,capstone">
+              <img src="images/course-design.svg" alt="UI layout grid and typography specimen" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-rose">UI/UX Design</span>
+                  <span class="rating" aria-label="Rated 4.8 out of 5">★ 4.8 (980)</span>
+                </div>
+                <h3>Interface Architecture &amp; Figma Systems</h3>
+                <p>Create reusable component libraries, accessible contrast tokens, and interactive prototypes.</p>
+                <div class="course-footer">
+                  <span class="price">$39 <del>$79</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card" data-category="Data Science" data-level="Intermediate" data-duration="medium" data-features="certificate,capstone,mentor">
+              <img src="images/course-data.svg" alt="Analytics charts and metric summary" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-slate">Data Science</span>
+                  <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9 (1,150)</span>
+                </div>
+                <h3>SQL &amp; Visual Analytics in Practice</h3>
+                <p>Query relational tables, clean messy records, and publish clear stakeholder dashboards.</p>
+                <div class="course-footer">
+                  <span class="price">$59 <del>$119</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card" data-category="AI & ML" data-level="Intermediate" data-duration="medium" data-features="certificate,capstone,mentor">
+              <img src="images/course-python.svg" alt="Python model training script snippet" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-teal">AI &amp; ML</span>
+                  <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9 (2,110)</span>
+                </div>
+                <h3>Python for Machine Learning Pipelines</h3>
+                <p>Prepare training sets, fit classification models, and measure precision and recall.</p>
+                <div class="course-footer">
+                  <span class="price">$64 <del>$129</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card" data-category="Business" data-level="Beginner" data-duration="short" data-features="certificate">
+              <img src="images/course-business.svg" alt="Product growth and retention chart" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-amber">Business</span>
+                  <span class="rating" aria-label="Rated 4.7 out of 5">★ 4.7 (640)</span>
+                </div>
+                <h3>Product Roadmapping &amp; Agile Execution</h3>
+                <p>Prioritize feature backlogs, write crisp specs, and run effective sprint reviews.</p>
+                <div class="course-footer">
+                  <span class="price">$44 <del>$89</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card" data-category="Cloud DevOps" data-level="Advanced" data-duration="medium" data-features="certificate,capstone,mentor">
+              <img src="images/course-cloud.svg" alt="Cloud deployment pipeline diagram" width="400" height="220" />
+              <div class="course-body">
+                <div class="course-meta">
+                  <span class="tag tag-slate">Cloud DevOps</span>
+                  <span class="rating" aria-label="Rated 4.8 out of 5">★ 4.8 (790)</span>
+                </div>
+                <h3>Containers, CI/CD &amp; Cloud Hosting</h3>
+                <p>Package apps with Docker, automate test pipelines, and monitor production releases.</p>
+                <div class="course-footer">
+                  <span class="price">$54 <del>$109</del></span>
+                  <a href="#contact" class="btn btn-sm btn-primary">Enroll</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="testimonials-heading">Learner Stories</h2>
+          <p>How graduates apply these projects in internships and full-time roles</p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “Building responsive layouts and interactive JS components gave me concrete portfolio work to show during frontend interviews.”
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">AS</div>
+              <div>
+                <strong>Aarav Sharma</strong>
+                <span>Frontend Intern</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “The exercises focus on real datasets and clean SQL queries rather than endless theory slides.”
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">PN</div>
+              <div>
+                <strong>Priya Nair</strong>
+                <span>Data Analyst</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “I finally understood spacing scales, mobile breakpoints, and component states in a practical way.”
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">RV</div>
+              <div>
+                <strong>Rohan Verma</strong>
+                <span>UI Designer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pricing-heading">Membership Plans</h2>
+          <p>Start with free labs or upgrade for full catalog and mentor feedback</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Free</h3>
+            <p class="plan-desc">For trying out beginner lessons</p>
+            <p class="plan-price">$0 <span>/ month</span></p>
+            <ul class="plan-features">
+              <li>✓ 15 open starter lessons</li>
+              <li>✓ Community Q&amp;A access</li>
+              <li>✓ Browser code &amp; note sync</li>
+              <li class="muted">✕ Verified certificates</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Create Free Account</a>
+          </article>
+
+          <article class="pricing-card featured">
+            <span class="popular-ribbon">Popular</span>
+            <h3>Builder Pro</h3>
+            <p class="plan-desc">For serious skill &amp; portfolio building</p>
+            <p class="plan-price">$19 <span>/ month</span></p>
+            <ul class="plan-features">
+              <li>✓ All 180+ courses &amp; capstone labs</li>
+              <li>✓ Shareable completion certificates</li>
+              <li>✓ Starter repos &amp; grading rubrics</li>
+              <li>✓ Mentor office-hour responses</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Start Pro Trial</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Team &amp; Lab</h3>
+            <p class="plan-desc">For study groups and small teams</p>
+            <p class="plan-price">$49 <span>/ month</span></p>
+            <ul class="plan-features">
+              <li>✓ Up to 10 Builder Pro seats</li>
+              <li>✓ Shared progress tracking</li>
+              <li>✓ Custom track assignments</li>
+              <li>✓ Direct onboarding help</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Talk to Us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 id="contact-heading">Need Help Picking a Track?</h2>
+          <p>
+            Tell us what you are aiming to build or learn next, and we will suggest a starting path.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Email:</strong> hello@skillforge.example</li>
+            <li><strong>Phone:</strong> +91 124 489 2100</li>
+            <li><strong>Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM IST</li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form" id="inquiry-form" aria-label="Course inquiry form">
+          <div class="form-group">
+            <label for="full-name">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="full-name" name="full_name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email-address">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email-address" name="email" placeholder="name@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="track-select">Track of Interest <span aria-hidden="true">*</span></label>
+            <select id="track-select" name="track" required>
+              <option value="">Select a track</option>
+              <option value="Development">Web &amp; App Dev</option>
+              <option value="Data Science">Data &amp; Analytics</option>
+              <option value="AI & ML">Applied AI &amp; ML</option>
+              <option value="UI/UX Design">Product &amp; UI Design</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message-box">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="message-box"
+              name="message"
+              rows="4"
+              placeholder="Share your background and learning goal..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand footer-logo">
+          <span class="brand-icon" aria-hidden="true">⚡</span>
+          <span class="brand-name">SkillForge</span>
+        </a>
+        <p>Hands-on online courses designed around real projects and clear fundamentals.</p>
+        <div class="social-links" aria-label="Social links">
+          <a href="#top" aria-label="GitHub">GH</a>
+          <a href="#top" aria-label="LinkedIn">IN</a>
+          <a href="#top" aria-label="X">X</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#categories">Learning Tracks</a></li>
+          <li><a href="#courses">Course Catalog</a></li>
+          <li><a href="#pricing">Membership Plans</a></li>
+          <li><a href="#testimonials">Learner Stories</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#contact">Track Guidance</a></li>
+          <li><a href="#contact">Support Desk</a></li>
+          <li><a href="#contact">Certificates</a></li>
+          <li><a href="#contact">Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Policies</h4>
+        <ul class="footer-links">
+          <li><a href="#top">Privacy</a></li>
+          <li><a href="#top">Terms</a></li>
+          <li><a href="#top">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 SkillForge. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
